@@ -19,3 +19,5 @@ Log files for all of our matches
 - [2026 Hudson Valley Regional](</2026nysu/>)
 - [2026 Gotham Regional](</2026nyn2/>)
 - [2026 Daly Division](</2026dal/>)
+- [2026 BattleCry](</2026bc/>)
+- [2026 NYC Robo Replay](</2024nycrr/>)
